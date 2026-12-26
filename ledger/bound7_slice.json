@@ -1,0 +1,104 @@
+{
+ "ct_rank_counts": {
+  "0": 2,
+  "2": 2,
+  "4": 1
+ },
+ "height_cutoff": 10000000,
+ "height_definition": "H(X) = max_{x in X} max(|num(x)|, den(x)) for reduced rational entries x = num/den (den > 0)",
+ "schema": "closure-census-bound7-slice/1",
+ "selected_count": 5,
+ "selected_rows": [
+  {
+   "bound": 7,
+   "ct_rank": 0,
+   "ct_status": "NO_INFORMATION",
+   "entries": [
+    "-24288/35",
+    "-3575/84",
+    "-441/55",
+    "-1525/924",
+    "-287/660",
+    "-33/140"
+   ],
+   "height": 24288,
+   "id": "S0208",
+   "rank_upper": 7,
+   "rq4": 2,
+   "rq5": 1
+  },
+  {
+   "bound": 7,
+   "ct_rank": 0,
+   "ct_status": "NO_INFORMATION",
+   "entries": [
+    "-555/14",
+    "-1105/168",
+    "-1519/384",
+    "-267/224",
+    "-20480/73101",
+    "-627/3584"
+   ],
+   "height": 73101,
+   "id": "S1131",
+   "rank_upper": 7,
+   "rq4": 1,
+   "rq5": 1
+  },
+  {
+   "bound": 7,
+   "ct_rank": 2,
+   "ct_status": "PARTIAL_IMPROVEMENT",
+   "entries": [
+    "-134937/44800",
+    "-527436/180989",
+    "-3472/2175",
+    "-145197/207872",
+    "49300/214221",
+    "50825/155904"
+   ],
+   "height": 527436,
+   "id": "S2937",
+   "rank_upper": 5,
+   "rq4": 1,
+   "rq5": 1
+  },
+  {
+   "bound": 7,
+   "ct_rank": 2,
+   "ct_status": "PARTIAL_IMPROVEMENT",
+   "entries": [
+    "-148225/6808",
+    "-462093/21560",
+    "-1205016/101695",
+    "-300696/208495",
+    "-11687/374440",
+    "20850/458689"
+   ],
+   "height": 1205016,
+   "id": "S1356",
+   "rank_upper": 5,
+   "rq4": 2,
+   "rq5": 1
+  },
+  {
+   "bound": 7,
+   "ct_rank": 4,
+   "ct_status": "PARTIAL_IMPROVEMENT",
+   "entries": [
+    "-5758368/822649",
+    "-1701/418",
+    "-304/297",
+    "-157586/233523",
+    "-58512/386441",
+    "143/1026"
+   ],
+   "height": 5758368,
+   "id": "S2142",
+   "rank_upper": 3,
+   "rq4": 0,
+   "rq5": 3
+  }
+ ],
+ "source_corpus": "Paper 109 v2 (papers/supp_109_v2.zip: census/cxsweep_final.csv + data/sextuples.csv)"
+}

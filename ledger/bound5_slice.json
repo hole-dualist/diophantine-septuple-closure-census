@@ -1,0 +1,958 @@
+{
+ "ct_rank_counts": {
+  "0": 10,
+  "2": 25,
+  "4": 12
+ },
+ "excluded_count": 11,
+ "excluded_rows": [
+  {
+   "bound": 5,
+   "exclusion_source": "Paper 108 / 224 (S41-unit census, row 6)",
+   "height": 6688,
+   "id": "S1372",
+   "rq4": 2,
+   "rq5": 2
+  },
+  {
+   "bound": 5,
+   "exclusion_source": "Paper 108 / 224 (S41-unit census, row 17)",
+   "height": 8184,
+   "id": "S0110",
+   "rq4": 1,
+   "rq5": 1
+  },
+  {
+   "bound": 5,
+   "exclusion_source": "Paper 108 / 224 (S41-unit census, row 143)",
+   "height": 13720,
+   "id": "S4070",
+   "rq4": 3,
+   "rq5": 1
+  },
+  {
+   "bound": 5,
+   "exclusion_source": "Paper 108 / 224 (S41-unit census, row 31)",
+   "height": 16184,
+   "id": "S2035",
+   "rq4": 2,
+   "rq5": 1
+  },
+  {
+   "bound": 5,
+   "exclusion_source": "Paper 108 / 224 (S41-unit census, row 24)",
+   "height": 16275,
+   "id": "S0503",
+   "rq4": 2,
+   "rq5": 2
+  },
+  {
+   "bound": 5,
+   "exclusion_source": "Paper 108 / 224 (S41-unit census, row 132)",
+   "height": 21000,
+   "id": "S3344",
+   "rq4": 2,
+   "rq5": 1
+  },
+  {
+   "bound": 5,
+   "exclusion_source": "Paper 108 / 224 (S41-unit census, row 38)",
+   "height": 21483,
+   "id": "S2741",
+   "rq4": 2,
+   "rq5": 2
+  },
+  {
+   "bound": 5,
+   "exclusion_source": "Paper 108 / 224 (S41-unit census, row 3)",
+   "height": 30723,
+   "id": "S1856",
+   "rq4": 2,
+   "rq5": 2
+  },
+  {
+   "bound": 5,
+   "exclusion_source": "Paper 108 / 224 (S41-unit census, row 28)",
+   "height": 90828,
+   "id": "S1844",
+   "rq4": 2,
+   "rq5": 2
+  },
+  {
+   "bound": 5,
+   "exclusion_source": "Paper 108 / 224 (S41-unit census, row 50)",
+   "height": 106560,
+   "id": "S0863",
+   "rq4": 2,
+   "rq5": 1
+  },
+  {
+   "bound": 5,
+   "exclusion_source": "Paper 108 / 224 (S41-unit census, row 7)",
+   "height": 127160,
+   "id": "S1838",
+   "rq4": 2,
+   "rq5": 2
+  }
+ ],
+ "height_cutoff": 200000,
+ "height_definition": "H(X) = max_{x in X} max(|num(x)|, den(x)) for reduced rational entries x = num/den (den > 0)",
+ "outcome_counts": {
+  "NO_INFORMATION": 10,
+  "PARTIAL_IMPROVEMENT": 24,
+  "RANK_ONE": 12,
+  "TORSION_UNRESOLVED": 1
+ },
+ "schema": "closure-census-bound5-slice/1",
+ "selected_count": 47,
+ "selected_rows": [
+  {
+   "bound": 5,
+   "ct_rank": 0,
+   "ct_status": "NO_INFORMATION",
+   "entries": [
+    "-512/15",
+    "-1463/60",
+    "-225/64",
+    "-287/240",
+    "-47/60",
+    "-225/1156"
+   ],
+   "height": 1463,
+   "id": "S1176",
+   "rank_upper": 5,
+   "rq4": 1,
+   "rq5": 1
+  },
+  {
+   "bound": 5,
+   "ct_rank": 0,
+   "ct_status": "NO_INFORMATION",
+   "entries": [
+    "-1771/1560",
+    "-1825/1794",
+    "-1219/1560",
+    "-325/552",
+    "1152/1495",
+    "2431/2760"
+   ],
+   "height": 2760,
+   "id": "S4104",
+   "rank_upper": 5,
+   "rq4": 2,
+   "rq5": 1
+  },
+  {
+   "bound": 5,
+   "ct_rank": 2,
+   "ct_status": "PARTIAL_IMPROVEMENT",
+   "entries": [
+    "-1870/729",
+    "-1192/495",
+    "-3321/1760",
+    "-1280/1331",
+    "341/1440",
+    "1235/3168"
+   ],
+   "height": 3321,
+   "id": "S3075",
+   "rank_upper": 3,
+   "rq4": 3,
+   "rq5": 2
+  },
+  {
+   "bound": 5,
+   "ct_rank": 2,
+   "ct_status": "PARTIAL_IMPROVEMENT",
+   "entries": [
+    "-567/220",
+    "-1421/660",
+    "-355/231",
+    "-3553/3780",
+    "143/420",
+    "800/2079"
+   ],
+   "height": 3780,
+   "id": "S3064",
+   "rank_upper": 3,
+   "rq4": 3,
+   "rq5": 1
+  },
+  {
+   "bound": 5,
+   "ct_rank": 2,
+   "ct_status": "PARTIAL_IMPROVEMENT",
+   "entries": [
+    "-989/2",
+    "-2163/184",
+    "-3627/736",
+    "-363/184",
+    "-2829/3872",
+    "-256/2783"
+   ],
+   "height": 3872,
+   "id": "S0267",
+   "rank_upper": 3,
+   "rq4": 2,
+   "rq5": 2
+  },
+  {
+   "bound": 5,
+   "ct_rank": 2,
+   "ct_status": "PARTIAL_IMPROVEMENT",
+   "entries": [
+    "-175/132",
+    "-1376/1155",
+    "-33/35",
+    "209/420",
+    "3675/5324",
+    "288/385"
+   ],
+   "height": 5324,
+   "id": "S3774",
+   "rank_upper": 3,
+   "rq4": 3,
+   "rq5": 2
+  },
+  {
+   "bound": 5,
+   "ct_rank": 0,
+   "ct_status": "NO_INFORMATION",
+   "entries": [
+    "-247/60",
+    "-6592/1815",
+    "-3875/1452",
+    "-9/5",
+    "-847/1500",
+    "579/2420"
+   ],
+   "height": 6592,
+   "id": "S2625",
+   "rank_upper": 5,
+   "rq4": 2,
+   "rq5": 1
+  },
+  {
+   "bound": 5,
+   "ct_rank": 2,
+   "ct_status": "PARTIAL_IMPROVEMENT",
+   "entries": [
+    "-155/4",
+    "-4235/324",
+    "-5600/1089",
+    "-20/9",
+    "-243/484",
+    "-2324/9801"
+   ],
+   "height": 9801,
+   "id": "S1145",
+   "rank_upper": 3,
+   "rq4": 2,
+   "rq5": 1
+  },
+  {
+   "bound": 5,
+   "ct_rank": 2,
+   "ct_status": "PARTIAL_IMPROVEMENT",
+   "entries": [
+    "-9855/5488",
+    "-512/315",
+    "-3895/4032",
+    "1053/2240",
+    "91/180",
+    "2135/3844"
+   ],
+   "height": 9855,
+   "id": "S3432",
+   "rank_upper": 3,
+   "rq4": 2,
+   "rq5": 1
+  },
+  {
+   "bound": 5,
+   "ct_rank": 2,
+   "ct_status": "PARTIAL_IMPROVEMENT",
+   "entries": [
+    "-3960/2809",
+    "-11960/9537",
+    "-26/33",
+    "-11/24",
+    "45/88",
+    "2232/3179"
+   ],
+   "height": 11960,
+   "id": "S3706",
+   "rank_upper": 3,
+   "rq4": 1,
+   "rq5": 2
+  },
+  {
+   "bound": 5,
+   "ct_rank": 0,
+   "ct_status": "NO_INFORMATION",
+   "entries": [
+    "-2080/33",
+    "-12727/540",
+    "-7136/2145",
+    "-2299/780",
+    "-3483/2860",
+    "-85/1716"
+   ],
+   "height": 12727,
+   "id": "S0939",
+   "rank_upper": 5,
+   "rq4": 2,
+   "rq5": 1
+  },
+  {
+   "bound": 5,
+   "ct_rank": 4,
+   "ct_status": "RANK_ONE",
+   "entries": [
+    "-6600",
+    "-3003/8",
+    "-2024/625",
+    "-6027/5000",
+    "-3016/12769",
+    "-3/200"
+   ],
+   "height": 12769,
+   "id": "S0031",
+   "rank_upper": 1,
+   "rq4": 1,
+   "rq5": 1
+  },
+  {
+   "bound": 5,
+   "ct_rank": 0,
+   "ct_status": "NO_INFORMATION",
+   "entries": [
+    "-2726/507",
+    "-12312/2809",
+    "-895/216",
+    "-14504/7803",
+    "-7/24",
+    "88/507"
+   ],
+   "height": 14504,
+   "id": "S2394",
+   "rank_upper": 5,
+   "rq4": 1,
+   "rq5": 1
+  },
+  {
+   "bound": 5,
+   "ct_rank": 0,
+   "ct_status": "NO_INFORMATION",
+   "entries": [
+    "-4875/224",
+    "-392/65",
+    "-78/35",
+    "-376/455",
+    "-5883/14560",
+    "456/11375"
+   ],
+   "height": 14560,
+   "id": "S1357",
+   "rank_upper": 5,
+   "rq4": 2,
+   "rq5": 1
+  },
+  {
+   "bound": 5,
+   "ct_rank": 2,
+   "ct_status": "PARTIAL_IMPROVEMENT",
+   "entries": [
+    "-171/160",
+    "-3857/3630",
+    "-11925/18392",
+    "5893/9120",
+    "1573/2280",
+    "6400/6897"
+   ],
+   "height": 18392,
+   "id": "S3994",
+   "rank_upper": 3,
+   "rq4": 3,
+   "rq5": 1
+  },
+  {
+   "bound": 5,
+   "ct_rank": 2,
+   "ct_status": "PARTIAL_IMPROVEMENT",
+   "entries": [
+    "-3211/180",
+    "-99/20",
+    "-5535/2704",
+    "-9856/7605",
+    "-20615/24336",
+    "640/11449"
+   ],
+   "height": 24336,
+   "id": "S1449",
+   "rank_upper": 3,
+   "rq4": 1,
+   "rq5": 1
+  },
+  {
+   "bound": 5,
+   "ct_rank": 4,
+   "ct_status": "RANK_ONE",
+   "entries": [
+    "-29835/8",
+    "-14280/13",
+    "-2184/361",
+    "-14168/3159",
+    "-6/13",
+    "-2365/25272"
+   ],
+   "height": 29835,
+   "id": "S0055",
+   "rank_upper": 1,
+   "rq4": 1,
+   "rq5": 1
+  },
+  {
+   "bound": 5,
+   "ct_rank": 2,
+   "ct_status": "PARTIAL_IMPROVEMENT",
+   "entries": [
+    "-196/125",
+    "-1044/845",
+    "-500/441",
+    "-22099/30420",
+    "101/180",
+    "621/980"
+   ],
+   "height": 30420,
+   "id": "S4108",
+   "rank_upper": 3,
+   "rq4": 2,
+   "rq5": 2
+  },
+  {
+   "bound": 5,
+   "ct_rank": 2,
+   "ct_status": "PARTIAL_IMPROVEMENT",
+   "entries": [
+    "-1100/63",
+    "-7820/567",
+    "-38269/6480",
+    "-95/112",
+    "-243/560",
+    "-1147/5040"
+   ],
+   "height": 38269,
+   "id": "S1461",
+   "rank_upper": 3,
+   "rq4": 2,
+   "rq5": 0
+  },
+  {
+   "bound": 5,
+   "ct_rank": 2,
+   "ct_status": "TORSION_UNRESOLVED",
+   "entries": [
+    "-11223/2800",
+    "-14652/5075",
+    "-3472/2175",
+    "-6989/16464",
+    "8932/38307",
+    "2375/9744"
+   ],
+   "height": 38307,
+   "id": "S2658",
+   "rank_upper": 3,
+   "rq4": 2,
+   "rq5": 1
+  },
+  {
+   "bound": 5,
+   "ct_rank": 0,
+   "ct_status": "NO_INFORMATION",
+   "entries": [
+    "-13120/9317",
+    "-567/440",
+    "-77/90",
+    "2368/3465",
+    "3835/5544",
+    "28985/40824"
+   ],
+   "height": 40824,
+   "id": "S3709",
+   "rank_upper": 5,
+   "rq4": 3,
+   "rq5": 2
+  },
+  {
+   "bound": 5,
+   "ct_rank": 4,
+   "ct_status": "RANK_ONE",
+   "entries": [
+    "-3968/2295",
+    "-7429/4860",
+    "-24915/19652",
+    "21/85",
+    "23205/45796",
+    "1055/1836"
+   ],
+   "height": 45796,
+   "id": "S3472",
+   "rank_upper": 1,
+   "rq4": 2,
+   "rq5": 1
+  },
+  {
+   "bound": 5,
+   "ct_rank": 2,
+   "ct_status": "PARTIAL_IMPROVEMENT",
+   "entries": [
+    "-4301/60",
+    "-3232/345",
+    "-1881/460",
+    "-2208/4805",
+    "-20/69",
+    "-10965/48668"
+   ],
+   "height": 48668,
+   "id": "S0884",
+   "rank_upper": 3,
+   "rq4": 2,
+   "rq5": 1
+  },
+  {
+   "bound": 5,
+   "ct_rank": 2,
+   "ct_status": "PARTIAL_IMPROVEMENT",
+   "entries": [
+    "-23/20",
+    "-12075/11236",
+    "-96/115",
+    "35/92",
+    "99/115",
+    "42315/48668"
+   ],
+   "height": 48668,
+   "id": "S3905",
+   "rank_upper": 3,
+   "rq4": 2,
+   "rq5": 1
+  },
+  {
+   "bound": 5,
+   "ct_rank": 4,
+   "ct_status": "RANK_ONE",
+   "entries": [
+    "-27375/8192",
+    "-46008/16129",
+    "-21413/13824",
+    "-424/675",
+    "15200/59643",
+    "3441/12800"
+   ],
+   "height": 59643,
+   "id": "S2851",
+   "rank_upper": 1,
+   "rq4": 1,
+   "rq5": 1
+  },
+  {
+   "bound": 5,
+   "ct_rank": 2,
+   "ct_status": "PARTIAL_IMPROVEMENT",
+   "entries": [
+    "-512/315",
+    "-68425/46656",
+    "-3895/4032",
+    "1053/2240",
+    "91/180",
+    "2135/3844"
+   ],
+   "height": 68425,
+   "id": "S3536",
+   "rank_upper": 3,
+   "rq4": 2,
+   "rq5": 1
+  },
+  {
+   "bound": 5,
+   "ct_rank": 4,
+   "ct_status": "RANK_ONE",
+   "entries": [
+    "-224/209",
+    "-72105/68644",
+    "-753/836",
+    "20757/27436",
+    "4085/5324",
+    "195/209"
+   ],
+   "height": 72105,
+   "id": "S3989",
+   "rank_upper": 1,
+   "rq4": 2,
+   "rq5": 1
+  },
+  {
+   "bound": 5,
+   "ct_rank": 2,
+   "ct_status": "PARTIAL_IMPROVEMENT",
+   "entries": [
+    "-5159/72",
+    "-2970/343",
+    "-4995/616",
+    "-1856/693",
+    "-56/99",
+    "-14155/74536"
+   ],
+   "height": 74536,
+   "id": "S0887",
+   "rank_upper": 3,
+   "rq4": 2,
+   "rq5": 1
+  },
+  {
+   "bound": 5,
+   "ct_rank": 2,
+   "ct_status": "PARTIAL_IMPROVEMENT",
+   "entries": [
+    "-82467/1664",
+    "-1870/273",
+    "-760/273",
+    "-38465/19968",
+    "-1521/896",
+    "-184/273"
+   ],
+   "height": 82467,
+   "id": "S1037",
+   "rank_upper": 3,
+   "rq4": 2,
+   "rq5": 1
+  },
+  {
+   "bound": 5,
+   "ct_rank": 4,
+   "ct_status": "RANK_ONE",
+   "entries": [
+    "-85527/116",
+    "-1827/68",
+    "-30485/5916",
+    "-17748/18769",
+    "-85/348",
+    "-140/1479"
+   ],
+   "height": 85527,
+   "id": "S0194",
+   "rank_upper": 1,
+   "rq4": 0,
+   "rq5": 2
+  },
+  {
+   "bound": 5,
+   "ct_rank": 0,
+   "ct_status": "NO_INFORMATION",
+   "entries": [
+    "-1365/44",
+    "-364/55",
+    "-132/65",
+    "-50820/89557",
+    "-1173/2860",
+    "-145/572"
+   ],
+   "height": 89557,
+   "id": "S1208",
+   "rank_upper": 5,
+   "rq4": 2,
+   "rq5": 1
+  },
+  {
+   "bound": 5,
+   "ct_rank": 2,
+   "ct_status": "PARTIAL_IMPROVEMENT",
+   "entries": [
+    "-93184/6375",
+    "-16625/3264",
+    "-4811/1680",
+    "-153/140",
+    "-4209/9520",
+    "-301/1020"
+   ],
+   "height": 93184,
+   "id": "S1548",
+   "rank_upper": 3,
+   "rq4": 2,
+   "rq5": 1
+  },
+  {
+   "bound": 5,
+   "ct_rank": 0,
+   "ct_status": "NO_INFORMATION",
+   "entries": [
+    "-6528/1505",
+    "-2499/860",
+    "-95403/58480",
+    "-1075/1904",
+    "2175/20468",
+    "473/2380"
+   ],
+   "height": 95403,
+   "id": "S2574",
+   "rank_upper": 5,
+   "rq4": 2,
+   "rq5": 2
+  },
+  {
+   "bound": 5,
+   "ct_rank": 4,
+   "ct_status": "RANK_ONE",
+   "entries": [
+    "-95/18",
+    "-3536/855",
+    "-693/190",
+    "-49600/31939",
+    "16560/101251",
+    "14326/75645"
+   ],
+   "height": 101251,
+   "id": "S2407",
+   "rank_upper": 1,
+   "rq4": 1,
+   "rq5": 1
+  },
+  {
+   "bound": 5,
+   "ct_rank": 4,
+   "ct_status": "RANK_ONE",
+   "entries": [
+    "-741/464",
+    "-94047/98800",
+    "-1500/7163",
+    "39525/114608",
+    "25636/57475",
+    "5548/9425"
+   ],
+   "height": 114608,
+   "id": "S3556",
+   "rank_upper": 1,
+   "rq4": 1,
+   "rq5": 1
+  },
+  {
+   "bound": 5,
+   "ct_rank": 2,
+   "ct_status": "PARTIAL_IMPROVEMENT",
+   "entries": [
+    "-86043/13924",
+    "-121923/24389",
+    "-6201/2668",
+    "-544/667",
+    "399/2668",
+    "1856/12167"
+   ],
+   "height": 121923,
+   "id": "S2271",
+   "rank_upper": 3,
+   "rq4": 2,
+   "rq5": 1
+  },
+  {
+   "bound": 5,
+   "ct_rank": 4,
+   "ct_status": "RANK_ONE",
+   "entries": [
+    "-4811/600",
+    "-1089/136",
+    "-15232/9075",
+    "13325/117912",
+    "6125/49368",
+    "15318/122825"
+   ],
+   "height": 122825,
+   "id": "S1982",
+   "rank_upper": 1,
+   "rq4": 2,
+   "rq5": 2
+  },
+  {
+   "bound": 5,
+   "ct_rank": 2,
+   "ct_status": "PARTIAL_IMPROVEMENT",
+   "entries": [
+    "-72",
+    "-765/32",
+    "-1274/81",
+    "-13640/3969",
+    "-8/49",
+    "-8845/127008"
+   ],
+   "height": 127008,
+   "id": "S0882",
+   "rank_upper": 3,
+   "rq4": 2,
+   "rq5": 1
+  },
+  {
+   "bound": 5,
+   "ct_rank": 4,
+   "ct_status": "RANK_ONE",
+   "entries": [
+    "-127008/11881",
+    "-25181/5292",
+    "-32/27",
+    "-4181/5292",
+    "-2009/4563",
+    "57/676"
+   ],
+   "height": 127008,
+   "id": "S1730",
+   "rank_upper": 1,
+   "rq4": 0,
+   "rq5": 1
+  },
+  {
+   "bound": 5,
+   "ct_rank": 4,
+   "ct_status": "RANK_ONE",
+   "entries": [
+    "-4125/98",
+    "-52173/2048",
+    "-19525/1568",
+    "-62976/13475",
+    "-141303/107800",
+    "-343/8800"
+   ],
+   "height": 141303,
+   "id": "S1102",
+   "rank_upper": 1,
+   "rq4": 3,
+   "rq5": 1
+  },
+  {
+   "bound": 5,
+   "ct_rank": 2,
+   "ct_status": "PARTIAL_IMPROVEMENT",
+   "entries": [
+    "-6192/35",
+    "-12376/405",
+    "-149296/32805",
+    "-755/567",
+    "-5/7",
+    "-5544/47045"
+   ],
+   "height": 149296,
+   "id": "S0548",
+   "rank_upper": 3,
+   "rq4": 2,
+   "rq5": 1
+  },
+  {
+   "bound": 5,
+   "ct_rank": 2,
+   "ct_status": "PARTIAL_IMPROVEMENT",
+   "entries": [
+    "-456/13",
+    "-2125/416",
+    "-1001/800",
+    "-264/325",
+    "-31122/156025",
+    "-357/10400"
+   ],
+   "height": 156025,
+   "id": "S1165",
+   "rank_upper": 3,
+   "rq4": 2,
+   "rq5": 0
+  },
+  {
+   "bound": 5,
+   "ct_rank": 4,
+   "ct_status": "RANK_ONE",
+   "entries": [
+    "-14168/15",
+    "-792/35",
+    "-3015/616",
+    "-2639/1320",
+    "-50/231",
+    "-10199/159720"
+   ],
+   "height": 159720,
+   "id": "S0163",
+   "rank_upper": 1,
+   "rq4": 3,
+   "rq5": 2
+  },
+  {
+   "bound": 5,
+   "ct_rank": 2,
+   "ct_status": "PARTIAL_IMPROVEMENT",
+   "entries": [
+    "-51480/37",
+    "-1295/24",
+    "-2408/555",
+    "-164169/67240",
+    "-2013/1480",
+    "-7030/79707"
+   ],
+   "height": 164169,
+   "id": "S0126",
+   "rank_upper": 3,
+   "rq4": 1,
+   "rq5": 1
+  },
+  {
+   "bound": 5,
+   "ct_rank": 0,
+   "ct_status": "NO_INFORMATION",
+   "entries": [
+    "-14994/247",
+    "-79365/2432",
+    "-61440/12103",
+    "-179193/126464",
+    "-16055/25088",
+    "-19/416"
+   ],
+   "height": 179193,
+   "id": "S0954",
+   "rank_upper": 5,
+   "rq4": 3,
+   "rq5": 2
+  },
+  {
+   "bound": 5,
+   "ct_rank": 2,
+   "ct_status": "PARTIAL_IMPROVEMENT",
+   "entries": [
+    "-1591/240",
+    "-1792/555",
+    "-3515/1587",
+    "-2975/1776",
+    "-104481/189440",
+    "-165/592"
+   ],
+   "height": 189440,
+   "id": "S2191",
+   "rank_upper": 3,
+   "rq4": 1,
+   "rq5": 1
+  },
+  {
+   "bound": 5,
+   "ct_rank": 2,
+   "ct_status": "PARTIAL_IMPROVEMENT",
+   "entries": [
+    "-3648",
+    "-4125/98",
+    "-26128/1225",
+    "-49/50",
+    "-72912/196249",
+    "-102/1225"
+   ],
+   "height": 196249,
+   "id": "S0059",
+   "rank_upper": 3,
+   "rq4": 2,
+   "rq5": 1
+  }
+ ],
+ "source_corpus": "Paper 109 v2 (papers/supp_109_v2.zip: census/cxsweep_final.csv + data/sextuples.csv)",
+ "total_in_cutoff": 58
+}
