@@ -17,7 +17,6 @@ import json
 import lzma
 import math
 import os
-import pickle
 import re
 import sys
 import tarfile
@@ -543,9 +542,12 @@ def check_closure_row(row: dict, cert: dict, report: dict, code: int, X: list[Fr
         need(int(row["quotient_dimension"]) == len(cert.get("pairing", {}).get("quotient_basis", [])), sid, "b5 quotient_dimension")
         need(res.get("pairing_matrix") == cert.get("pairing", {}).get("matrix"), sid, "b5 result pairing matrix")
 
-    # orders
-    ords = pickle.loads(out(f"ords_{key}.pkl"))
-    need(isinstance(ords, (list, tuple)) and len(ords) >= 100, sid, "ords table size")
+    # orders (plain JSON evidence, parsed with json.loads only)
+    ords_doc = json.loads(out(f"ords_{key}.json").decode("utf-8"))
+    need(isinstance(ords_doc, dict) and set(ords_doc) == {"schema", "entries"} and ords_doc.get("schema") == "closure-census-ords/1", sid, "ords JSON schema")
+    ords = ords_doc["entries"]
+    need(isinstance(ords, list) and len(ords) >= 100, sid, "ords table size")
+    need(all(isinstance(x, list) and len(x) == 3 and all(isinstance(v, int) and not isinstance(v, bool) for v in x) for x in ords), sid, "ords table shape")
     ords_list = [(int(q), int(N), int(o)) for q, N, o in ords]
     need(all(N > 0 and o > 0 for q, N, o in ords_list), sid, "ords invalid")
     need(len({q for q, N, o in ords_list}) == len(ords_list), sid, "ords duplicate q")
@@ -555,7 +557,7 @@ def check_closure_row(row: dict, cert: dict, report: dict, code: int, X: list[Fr
         m = re.match(r"^(\d+) (\d+) (\d+)\b", line)
         if m:
             parsed_txt.append((int(m.group(1)), int(m.group(2)), int(m.group(3))))
-    need(parsed_txt == ords_list, sid, "ords text vs pickle mismatch", len(parsed_txt), len(ords_list))
+    need(parsed_txt == ords_list, sid, "ords text vs JSON mismatch", len(parsed_txt), len(ords_list))
     gN = 0
     for q, N, o in ords_list:
         gN = math.gcd(gN, N)
@@ -583,12 +585,14 @@ def check_closure_row(row: dict, cert: dict, report: dict, code: int, X: list[Fr
         Lctrl_prod *= int(l)
     need(Lctrl_prod == row["Lctrl"], sid, "ctrl_stages product", Lctrl_prod, row["Lctrl"])
 
-    # sat / 2-saturation
-    sat = pickle.loads(out(f"sat_{key}.pkl"))
-    need(isinstance(sat, (tuple, list)) and len(sat) == 2, sid, "sat pkl shape")
-    sat_ok, sat_bad = sat
-    sat_ok_int = {int(k): int(v) for k, v in sat_ok.items()}
+    # sat / 2-saturation (plain JSON evidence, parsed with json.loads only)
+    sat_doc = json.loads(out(f"sat_{key}.json").decode("utf-8"))
+    need(isinstance(sat_doc, dict) and set(sat_doc) == {"schema", "ok", "bad"} and sat_doc.get("schema") == "closure-census-sat/1", sid, "sat JSON schema")
+    need(isinstance(sat_doc["ok"], dict) and isinstance(sat_doc["bad"], dict), sid, "sat JSON shape")
+    need(all(isinstance(k, str) and re.fullmatch(r"[1-9][0-9]*", k) and isinstance(v, int) and not isinstance(v, bool) for k, v in sat_doc["ok"].items()), sid, "sat ok JSON shape")
+    sat_bad = sat_doc["bad"]
     need(sat_bad == {}, sid, "sat bad nonzero", sat_bad)
+    sat_ok_int = {int(k): v for k, v in sat_doc["ok"].items()}
     ok_l = sat_witnesses(ords_list)
     need(sat_ok_int == ok_l, sid, "sat witness map mismatch", len(sat_ok_int), len(ok_l))
     for l, q in sat_ok_int.items():
@@ -929,7 +933,7 @@ def check_global(data: Path, rows_doc: dict, cert_entries: dict, out_entries: di
         key = int(r["key"])
         p = int(r["p"])
         names = {
-            "result.json", f"ords_{key}.pkl", f"sat_{key}.pkl", f"ords_{key}.out", f"sat2_{key}.out",
+            "result.json", f"ords_{key}.json", f"sat_{key}.json", f"ords_{key}.out", f"sat2_{key}.out",
             f"cachechk_{key}.out", f"satchk_{key}.out", f"ctrl2_{key}.out", f"chab_{key}_{p}.out",
             f"logtest_{key}_{p}.out", "sieve2_" + str(key) + ".out",
         }
@@ -946,6 +950,7 @@ def check_global(data: Path, rows_doc: dict, cert_entries: dict, out_entries: di
         names |= set(r["failed_prime_logs"])
         expected_outs |= {f"{root}/{n}" for n in names}
     need(set(out_entries) == expected_outs, "outputs archive member set", sorted(set(out_entries) ^ expected_outs)[:10])
+    need(not any(name.endswith(".pkl") for name in out_entries), "outputs archive contains a .pkl member")
 
     expected_cons = {"constraints/members.sha256"} | {f"constraints/bound3/{x}.bin" for x in ids3} | {f"constraints/bound5/{x}.bin" for x in ids5}
     need(set(cons_entries) == expected_cons, "constraints archive member set")
