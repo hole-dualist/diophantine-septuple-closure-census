@@ -1,6 +1,52 @@
 {
  "ctpairing_verify_sha256": "86cd69d57351619399e7e7d87c503874830f88cf066a9061e80d1f2f829b8e64",
  "ctpairing_version": "2.1.0",
+ "prior_work_overlap": {
+  "aharodni_225": {
+   "non_overlap_upper_bound": {
+    "bound3": 267,
+    "bound5": 12,
+    "total": 279
+   },
+   "overlap_bound3": 31,
+   "overlap_bound5": 0,
+   "overlap_count": 31,
+   "overlap_ids": [
+    "S0282",
+    "S0328",
+    "S0630",
+    "S0720",
+    "S0722",
+    "S0870",
+    "S0941",
+    "S1026",
+    "S1101",
+    "S1190",
+    "S1262",
+    "S1331",
+    "S1553",
+    "S1557",
+    "S1819",
+    "S2175",
+    "S2325",
+    "S2688",
+    "S2973",
+    "S3098",
+    "S3203",
+    "S3477",
+    "S3522",
+    "S3568",
+    "S3579",
+    "S3770",
+    "S3801",
+    "S4013",
+    "S4014",
+    "S4045",
+    "S4120"
+   ],
+   "source": "ledger/aharodni_225_results.csv"
+  }
+ },
  "rank_reductions": [
   {
    "bound": 7,
@@ -641,7 +687,7 @@
       1
      ],
      "closure_driver": "code/closure/drivers/o603_auto_retry.py",
-     "closure_driver_sha256": "4a19142d9706c7fb9650de468479a9746ff2b272d10c20b82815fa2a872665c6",
+     "closure_driver_sha256": "e50b10c27fc2c7b4b06fc9d7773295833d7dff8968547e2b4d5180f86a222ae0",
      "closure_record": "outputs/bound3/S0085/result.json",
      "closure_verdict_log": null,
      "companion": "certificates/bound3/S0085_data.json",
@@ -2153,7 +2199,7 @@
       1
      ],
      "closure_driver": "code/closure/drivers/o603_auto_retry.py",
-     "closure_driver_sha256": "4a19142d9706c7fb9650de468479a9746ff2b272d10c20b82815fa2a872665c6",
+     "closure_driver_sha256": "e50b10c27fc2c7b4b06fc9d7773295833d7dff8968547e2b4d5180f86a222ae0",
      "closure_record": "outputs/bound3/S0268/result.json",
      "closure_verdict_log": null,
      "companion": "certificates/bound3/S0268_data.json",
@@ -3147,7 +3193,7 @@
       1
      ],
      "closure_driver": "code/closure/drivers/o603_auto_retry.py",
-     "closure_driver_sha256": "4a19142d9706c7fb9650de468479a9746ff2b272d10c20b82815fa2a872665c6",
+     "closure_driver_sha256": "e50b10c27fc2c7b4b06fc9d7773295833d7dff8968547e2b4d5180f86a222ae0",
      "closure_record": "outputs/bound3/S0328/result.json",
      "closure_verdict_log": null,
      "companion": "certificates/bound3/S0328_data.json",
@@ -5951,7 +5997,7 @@
       1
      ],
      "closure_driver": "code/closure/drivers/o603_auto_retry.py",
-     "closure_driver_sha256": "4a19142d9706c7fb9650de468479a9746ff2b272d10c20b82815fa2a872665c6",
+     "closure_driver_sha256": "e50b10c27fc2c7b4b06fc9d7773295833d7dff8968547e2b4d5180f86a222ae0",
      "closure_record": "outputs/bound3/S0722/result.json",
      "closure_verdict_log": null,
      "companion": "certificates/bound3/S0722_data.json",
@@ -6549,7 +6595,7 @@
       1
      ],
      "closure_driver": "code/closure/drivers/o603_auto_retry.py",
-     "closure_driver_sha256": "4a19142d9706c7fb9650de468479a9746ff2b272d10c20b82815fa2a872665c6",
+     "closure_driver_sha256": "e50b10c27fc2c7b4b06fc9d7773295833d7dff8968547e2b4d5180f86a222ae0",
      "closure_record": "outputs/bound3/S0870/result.json",
      "closure_verdict_log": null,
      "companion": "certificates/bound3/S0870_data.json",
@@ -8760,7 +8806,7 @@
       1
      ],
      "closure_driver": "code/closure/drivers/o603_auto_retry.py",
-     "closure_driver_sha256": "4a19142d9706c7fb9650de468479a9746ff2b272d10c20b82815fa2a872665c6",
+     "closure_driver_sha256": "e50b10c27fc2c7b4b06fc9d7773295833d7dff8968547e2b4d5180f86a222ae0",
      "closure_record": "outputs/bound3/S1091/result.json",
      "closure_verdict_log": null,
      "companion": "certificates/bound3/S1091_data.json",
@@ -9110,7 +9156,7 @@
       1
      ],
      "closure_driver": "code/closure/drivers/o603_auto_retry.py",
-     "closure_driver_sha256": "4a19142d9706c7fb9650de468479a9746ff2b272d10c20b82815fa2a872665c6",
+     "closure_driver_sha256": "e50b10c27fc2c7b4b06fc9d7773295833d7dff8968547e2b4d5180f86a222ae0",
      "closure_record": "outputs/bound3/S1118/result.json",
      "closure_verdict_log": null,
      "companion": "certificates/bound3/S1118_data.json",
@@ -9888,7 +9934,7 @@
       1
      ],
      "closure_driver": "code/closure/drivers/o603_auto_retry.py",
-     "closure_driver_sha256": "4a19142d9706c7fb9650de468479a9746ff2b272d10c20b82815fa2a872665c6",
+     "closure_driver_sha256": "e50b10c27fc2c7b4b06fc9d7773295833d7dff8968547e2b4d5180f86a222ae0",
      "closure_record": "outputs/bound3/S1229/result.json",
      "closure_verdict_log": null,
      "companion": "certificates/bound3/S1229_data.json",
@@ -9978,7 +10024,7 @@
       1
      ],
      "closure_driver": "code/closure/drivers/o603_auto_retry.py",
-     "closure_driver_sha256": "4a19142d9706c7fb9650de468479a9746ff2b272d10c20b82815fa2a872665c6",
+     "closure_driver_sha256": "e50b10c27fc2c7b4b06fc9d7773295833d7dff8968547e2b4d5180f86a222ae0",
      "closure_record": "outputs/bound3/S1262/result.json",
      "closure_verdict_log": null,
      "companion": "certificates/bound3/S1262_data.json",
@@ -10205,7 +10251,7 @@
       1
      ],
      "closure_driver": "code/closure/drivers/o603_auto_retry.py",
-     "closure_driver_sha256": "4a19142d9706c7fb9650de468479a9746ff2b272d10c20b82815fa2a872665c6",
+     "closure_driver_sha256": "e50b10c27fc2c7b4b06fc9d7773295833d7dff8968547e2b4d5180f86a222ae0",
      "closure_record": "outputs/bound3/S1285/result.json",
      "closure_verdict_log": null,
      "companion": "certificates/bound3/S1285_data.json",
@@ -12900,7 +12946,7 @@
       1
      ],
      "closure_driver": "code/closure/drivers/o603_auto_retry.py",
-     "closure_driver_sha256": "4a19142d9706c7fb9650de468479a9746ff2b272d10c20b82815fa2a872665c6",
+     "closure_driver_sha256": "e50b10c27fc2c7b4b06fc9d7773295833d7dff8968547e2b4d5180f86a222ae0",
      "closure_record": "outputs/bound3/S1538/result.json",
      "closure_verdict_log": null,
      "companion": "certificates/bound3/S1538_data.json",
@@ -13030,7 +13076,7 @@
       1
      ],
      "closure_driver": "code/closure/drivers/o603_auto_retry.py",
-     "closure_driver_sha256": "4a19142d9706c7fb9650de468479a9746ff2b272d10c20b82815fa2a872665c6",
+     "closure_driver_sha256": "e50b10c27fc2c7b4b06fc9d7773295833d7dff8968547e2b4d5180f86a222ae0",
      "closure_record": "outputs/bound3/S1541/result.json",
      "closure_verdict_log": null,
      "companion": "certificates/bound3/S1541_data.json",
@@ -17233,7 +17279,7 @@
       1
      ],
      "closure_driver": "code/closure/drivers/o603_auto_retry.py",
-     "closure_driver_sha256": "4a19142d9706c7fb9650de468479a9746ff2b272d10c20b82815fa2a872665c6",
+     "closure_driver_sha256": "e50b10c27fc2c7b4b06fc9d7773295833d7dff8968547e2b4d5180f86a222ae0",
      "closure_record": "outputs/bound3/S2211/result.json",
      "closure_verdict_log": null,
      "companion": "certificates/bound3/S2211_data.json",
@@ -17599,7 +17645,7 @@
       1
      ],
      "closure_driver": "code/closure/drivers/o603_auto_retry.py",
-     "closure_driver_sha256": "4a19142d9706c7fb9650de468479a9746ff2b272d10c20b82815fa2a872665c6",
+     "closure_driver_sha256": "e50b10c27fc2c7b4b06fc9d7773295833d7dff8968547e2b4d5180f86a222ae0",
      "closure_record": "outputs/bound3/S2248/result.json",
      "closure_verdict_log": null,
      "companion": "certificates/bound3/S2248_data.json",
@@ -19335,7 +19381,7 @@
       1
      ],
      "closure_driver": "code/closure/drivers/o603_auto_retry.py",
-     "closure_driver_sha256": "4a19142d9706c7fb9650de468479a9746ff2b272d10c20b82815fa2a872665c6",
+     "closure_driver_sha256": "e50b10c27fc2c7b4b06fc9d7773295833d7dff8968547e2b4d5180f86a222ae0",
      "closure_record": "outputs/bound3/S2609/result.json",
      "closure_verdict_log": null,
      "companion": "certificates/bound3/S2609_data.json",
@@ -21314,7 +21360,7 @@
       1
      ],
      "closure_driver": "code/closure/drivers/o603_auto_retry.py",
-     "closure_driver_sha256": "4a19142d9706c7fb9650de468479a9746ff2b272d10c20b82815fa2a872665c6",
+     "closure_driver_sha256": "e50b10c27fc2c7b4b06fc9d7773295833d7dff8968547e2b4d5180f86a222ae0",
      "closure_record": "outputs/bound3/S2973/result.json",
      "closure_verdict_log": null,
      "companion": "certificates/bound3/S2973_data.json",
@@ -21441,7 +21487,7 @@
       1
      ],
      "closure_driver": "code/closure/drivers/o603_auto_retry.py",
-     "closure_driver_sha256": "4a19142d9706c7fb9650de468479a9746ff2b272d10c20b82815fa2a872665c6",
+     "closure_driver_sha256": "e50b10c27fc2c7b4b06fc9d7773295833d7dff8968547e2b4d5180f86a222ae0",
      "closure_record": "outputs/bound3/S3020/result.json",
      "closure_verdict_log": null,
      "companion": "certificates/bound3/S3020_data.json",
@@ -21803,7 +21849,7 @@
       1
      ],
      "closure_driver": "code/closure/drivers/o603_auto_retry.py",
-     "closure_driver_sha256": "4a19142d9706c7fb9650de468479a9746ff2b272d10c20b82815fa2a872665c6",
+     "closure_driver_sha256": "e50b10c27fc2c7b4b06fc9d7773295833d7dff8968547e2b4d5180f86a222ae0",
      "closure_record": "outputs/bound3/S3026/result.json",
      "closure_verdict_log": null,
      "companion": "certificates/bound3/S3026_data.json",
@@ -22262,7 +22308,7 @@
       1
      ],
      "closure_driver": "code/closure/drivers/o603_auto_retry.py",
-     "closure_driver_sha256": "4a19142d9706c7fb9650de468479a9746ff2b272d10c20b82815fa2a872665c6",
+     "closure_driver_sha256": "e50b10c27fc2c7b4b06fc9d7773295833d7dff8968547e2b4d5180f86a222ae0",
      "closure_record": "outputs/bound3/S3081/result.json",
      "closure_verdict_log": null,
      "companion": "certificates/bound3/S3081_data.json",
@@ -23908,7 +23954,7 @@
       1
      ],
      "closure_driver": "code/closure/drivers/o603_auto_retry.py",
-     "closure_driver_sha256": "4a19142d9706c7fb9650de468479a9746ff2b272d10c20b82815fa2a872665c6",
+     "closure_driver_sha256": "e50b10c27fc2c7b4b06fc9d7773295833d7dff8968547e2b4d5180f86a222ae0",
      "closure_record": "outputs/bound3/S3203/result.json",
      "closure_verdict_log": null,
      "companion": "certificates/bound3/S3203_data.json",
@@ -25899,7 +25945,7 @@
       1
      ],
      "closure_driver": "code/closure/drivers/o603_auto_retry.py",
-     "closure_driver_sha256": "4a19142d9706c7fb9650de468479a9746ff2b272d10c20b82815fa2a872665c6",
+     "closure_driver_sha256": "e50b10c27fc2c7b4b06fc9d7773295833d7dff8968547e2b4d5180f86a222ae0",
      "closure_record": "outputs/bound3/S3477/result.json",
      "closure_verdict_log": null,
      "companion": "certificates/bound3/S3477_data.json",
@@ -28820,7 +28866,7 @@
       1
      ],
      "closure_driver": "code/closure/drivers/o603_auto_retry.py",
-     "closure_driver_sha256": "4a19142d9706c7fb9650de468479a9746ff2b272d10c20b82815fa2a872665c6",
+     "closure_driver_sha256": "e50b10c27fc2c7b4b06fc9d7773295833d7dff8968547e2b4d5180f86a222ae0",
      "closure_record": "outputs/bound3/S3712/result.json",
      "closure_verdict_log": null,
      "companion": "certificates/bound3/S3712_data.json",
@@ -29693,7 +29739,7 @@
       1
      ],
      "closure_driver": "code/closure/drivers/o603_auto_retry.py",
-     "closure_driver_sha256": "4a19142d9706c7fb9650de468479a9746ff2b272d10c20b82815fa2a872665c6",
+     "closure_driver_sha256": "e50b10c27fc2c7b4b06fc9d7773295833d7dff8968547e2b4d5180f86a222ae0",
      "closure_record": "outputs/bound3/S3803/result.json",
      "closure_verdict_log": null,
      "companion": "certificates/bound3/S3803_data.json",
@@ -30234,7 +30280,7 @@
       1
      ],
      "closure_driver": "code/closure/drivers/o603_auto_retry.py",
-     "closure_driver_sha256": "4a19142d9706c7fb9650de468479a9746ff2b272d10c20b82815fa2a872665c6",
+     "closure_driver_sha256": "e50b10c27fc2c7b4b06fc9d7773295833d7dff8968547e2b4d5180f86a222ae0",
      "closure_record": "outputs/bound3/S3815/result.json",
      "closure_verdict_log": null,
      "companion": "certificates/bound3/S3815_data.json",
@@ -32173,7 +32219,7 @@
       1
      ],
      "closure_driver": "code/closure/drivers/o603_auto_retry.py",
-     "closure_driver_sha256": "4a19142d9706c7fb9650de468479a9746ff2b272d10c20b82815fa2a872665c6",
+     "closure_driver_sha256": "e50b10c27fc2c7b4b06fc9d7773295833d7dff8968547e2b4d5180f86a222ae0",
      "closure_record": "outputs/bound3/S4088/result.json",
      "closure_verdict_log": null,
      "companion": "certificates/bound3/S4088_data.json",
@@ -35162,5 +35208,5 @@
    ]
   }
  },
- "verifier_sha256": "f7de4986274927c334c6499a225ec5b5799bb7844c4b06a02562c4929eecb94e"
+ "verifier_sha256": "aed8dc7e8f1fe082bb60e3c79cca2f9bfcaf666c854e413239f8d0d72e2a23b2"
 }

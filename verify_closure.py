@@ -9,8 +9,10 @@ from __future__ import annotations
 
 import argparse
 import ast
+import csv
 import hashlib
 import importlib.util
+import io
 import json
 import lzma
 import math
@@ -983,7 +985,63 @@ def check_global(data: Path, rows_doc: dict, cert_entries: dict, out_entries: di
     need(len(ex62) == 62 and ex62.isdisjoint(ex17), "o600 id overlaps")
     need(p3["total_unique_ids"] == 79 == len(ex62 | ex17), "exclusion total")
     need(set(p3["o615_prior_work_ids"]) == ex17, "o615 ids in prior_work")
-    need(p3["closure_overlap"] == [] and set(ids3 + ids5).isdisjoint(ex62 | ex17), "closure overlaps exclusions")
+    need(p3["closure_overlap"] == [] and set(ids3 + ids5).isdisjoint(ex62 | ex17), "closure overlaps candidate exclusions")
+
+    # Published earlier-table overlap (Aharodni [13], retained in Paper 225 v1 [14]).
+    ahar_csv_raw = (ledger / "aharodni_225_results.csv").read_bytes()
+    ahar_map_raw = (ledger / "aharodni_225_mapping.json").read_bytes()
+    ahmap = json.loads(ahar_map_raw.decode("utf-8"))
+    need(ahmap.get("schema") == "o665-aharodni-225-mapping/1", "aharodni mapping schema")
+    need(sha256_bytes(ahar_csv_raw) == ahmap["paper225"]["comparison_results"]["sha256"], "aharodni CSV sha")
+    areader = list(csv.DictReader(io.StringIO(ahar_csv_raw.decode("utf-8"))))
+    need(len(areader) == 67, "aharodni comparison rows", len(areader))
+    closure_by_content = {}
+    for rr0 in b3 + b5:
+        key = tuple(sorted(Fraction(x) for x in rr0["entries"]))
+        need(key not in closure_by_content, "duplicate closure content", rr0["id"])
+        closure_by_content[key] = rr0
+    need(len(closure_by_content) == 310, "closure content roster")
+    ahar_overlap = []
+    ahar_thms = Counter()
+    ahar_ext = Counter()
+    for ar in areader:
+        ahar_thms[ar["theorem"]] += 1
+        ahar_ext[ar["extension"]] += 1
+        ent = [ar[f"a{i}"].strip() for i in range(1, 7)]
+        need(len(ent) == 6 and len(set(ent)) == 6, "aharodni entries", ar["id"])
+        match = closure_by_content.get(tuple(sorted(Fraction(x) for x in ent)))
+        if match is not None:
+            need(match["id"] == ar["id"], "aharodni ID/content mismatch", ar["id"], match["id"])
+            need(match["section"] == "bound3", "aharodni overlap not bound3", match["id"])
+            need(ar["extension"] == "excluded" and ar["theorem"] == "2", "aharodni overlap not theorem-2 excluded", ar["id"])
+            ahar_overlap.append(match["id"])
+    ahar_overlap.sort()
+    need(len(ahar_overlap) == 31, "aharodni overlap count", len(ahar_overlap))
+    need(ahar_thms == {"1": 1, "2": 65, "5": 1}, "aharodni theorem counts", ahar_thms)
+    need(ahar_ext == {"excluded": 66, "open": 1}, "aharodni extension counts", ahar_ext)
+    acr = ahmap["comparison_result"]
+    need((acr["rows_total"], acr["overlap_count"], acr["overlap_bound3"], acr["overlap_bound5"],
+          acr["non_overlap_upper_bound_total"], acr["non_overlap_upper_bound_bound3"],
+          acr["non_overlap_upper_bound_bound5"]) == (67, 31, 31, 0, 279, 267, 12), "aharodni mapping counts", acr)
+    need(acr["theorem_counts"] == {"1": 1, "2": 65, "5": 1} and acr["extension_counts"] == {"excluded": 66, "open": 1}, "aharodni mapping table counts")
+    need(acr["overlap_all_theorem_2_excluded"] is True and acr["overlap_all_six_entries_exact"] is True and acr["overlap_id_equals_closure_id"] is True, "aharodni mapping exactness flags")
+    need(sorted(r0["id"] for r0 in ahmap["overlap_rows"]) == ahar_overlap and len(ahmap["overlap_rows"]) == 31, "aharodni overlap rows in mapping")
+    need(len(ahmap["comparison_rows"]) == 67, "aharodni comparison rows in mapping")
+    for rec0 in ahmap["comparison_rows"]:
+        ent = [str(x) for x in rec0["entries"]]
+        match = closure_by_content.get(tuple(sorted(Fraction(x) for x in ent)))
+        need((match["id"] if match else None) == rec0["overlap_closure_id"], "aharodni comparison mapping", rec0["id"])
+    supp_checks = ahmap["supplementary_prior_checks"]
+    need(supp_checks["paper225_comparison_rows_json"]["rows_checked"] == 29 and supp_checks["paper225_comparison_rows_json"]["overlap_count"] == 0, "aharodni 222/224 extra overlap")
+    need(supp_checks["paper225_orbit_fixed_rows"]["ids"] == ["V3", "V7", "V9", "V11"] and supp_checks["paper225_orbit_fixed_rows"]["rows_checked"] == 4 and supp_checks["paper225_orbit_fixed_rows"]["overlap_count"] == 0, "aharodni orbit extra overlap")
+    need(set(ahar_overlap) == set(p3["aharodni_225_overlap_ids"]) and p3["aharodni_225_overlap_count"] == 31, "aharodni overlap in prior_work")
+    need(set(ahar_overlap) <= set(ids3) and set(ahar_overlap).isdisjoint(ex62 | ex17), "aharodni overlap roster")
+    need(p3["candidate_exclusions_plus_overlap_unique_ids"] == 110, "exclusion plus overlap total", p3.get("candidate_exclusions_plus_overlap_unique_ids"))
+    need(p3["non_overlap_closure_upper_bound"] == {"bound3": 267, "bound5": 12, "total": 279}, "non-overlap upper bound in prior_work")
+    pco = prior["published_closure_overlaps"]["aharodni_225"]
+    need(pco["overlap_ids"] == ahar_overlap and pco["overlap_count"] == 31 and pco["table_rows"] == 67 and pco["non_overlap_upper_bound"] == {"bound3": 267, "bound5": 12, "total": 279}, "published overlap ledger")
+    rpo = rows_doc.get("prior_work_overlap", {}).get("aharodni_225", {})
+    need(rpo.get("overlap_ids") == ahar_overlap and rpo.get("overlap_count") == 31 and rpo.get("overlap_bound3") == 31 and rpo.get("overlap_bound5") == 0 and rpo.get("non_overlap_upper_bound") == {"bound3": 267, "bound5": 12, "total": 279}, "rows prior_work_overlap")
     p5 = prior["bound5"]
     need(p5["excluded_count"] == 11 and len(p5["excluded_ids"]) == 11, "bound5 exclusion count")
     need(set(p5["excluded_ids"]).isdisjoint(ids5), "bound5 closure overlaps exclusions")

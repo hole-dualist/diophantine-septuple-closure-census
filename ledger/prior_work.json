@@ -1,6 +1,47 @@
 {
  "bound3": {
+  "aharodni_225_overlap_count": 31,
+  "aharodni_225_overlap_ids": [
+   "S0282",
+   "S0328",
+   "S0630",
+   "S0720",
+   "S0722",
+   "S0870",
+   "S0941",
+   "S1026",
+   "S1101",
+   "S1190",
+   "S1262",
+   "S1331",
+   "S1553",
+   "S1557",
+   "S1819",
+   "S2175",
+   "S2325",
+   "S2688",
+   "S2973",
+   "S3098",
+   "S3203",
+   "S3477",
+   "S3522",
+   "S3568",
+   "S3579",
+   "S3770",
+   "S3801",
+   "S4013",
+   "S4014",
+   "S4045",
+   "S4120"
+  ],
+  "aharodni_225_overlap_source": "Aharodni [13]/[14], Paper 225 v1 comparison/results.csv; exact entry match",
+  "candidate_exclusions_plus_overlap_unique_ids": 110,
   "closure_overlap": [],
+  "non_overlap_closure_upper_bound": {
+   "bound3": 267,
+   "bound5": 12,
+   "total": 279
+  },
   "o600_category_counts": {
    "o577_lane4_closed": 2,
    "paper224_own_closed": 5,
@@ -117,8 +158,56 @@
    "S3344",
    "S4070"
   ],
-  "frame": "Post 293 bound-5 slice H <= 200000; separate from the 79 bound-3 exclusion IDs"
+  "frame": "Post 293 bound-5 slice H <= 200000; separate from the 79 bound-3 exclusion IDs and 31 published closure overlaps"
  },
- "frame": "bound-3 candidate frame only; separate from the 11 bound-5 prior-work exclusions",
+ "frame": "bound-3 candidate frame exclusions plus published closure overlap; separate from the 11 bound-5 prior-work exclusions",
+ "published_closure_overlaps": {
+  "aharodni_225": {
+   "caveat": "279 is an upper bound on rows not present in the earlier 67-row table, before any further deduplication; it is not certification that all 279 are new.",
+   "non_overlap_upper_bound": {
+    "bound3": 267,
+    "bound5": 12,
+    "total": 279
+   },
+   "overlap_bound3": 31,
+   "overlap_bound5": 0,
+   "overlap_count": 31,
+   "overlap_ids": [
+    "S0282",
+    "S0328",
+    "S0630",
+    "S0720",
+    "S0722",
+    "S0870",
+    "S0941",
+    "S1026",
+    "S1101",
+    "S1190",
+    "S1262",
+    "S1331",
+    "S1553",
+    "S1557",
+    "S1819",
+    "S2175",
+    "S2325",
+    "S2688",
+    "S2973",
+    "S3098",
+    "S3203",
+    "S3477",
+    "S3522",
+    "S3568",
+    "S3579",
+    "S3770",
+    "S3801",
+    "S4013",
+    "S4014",
+    "S4045",
+    "S4120"
+   ],
+   "source": "Aharodni [13]/[14], Paper 225 v1 comparison/results.csv (67 rows)",
+   "table_rows": 67
+  }
+ },
  "schema": "closure-census-prior-work/1"
 }
